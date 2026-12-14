@@ -6,10 +6,10 @@ A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hen
 
 ## Review and publish tool updates
 
-1. Edit the team's private Excel workbook in your shared folder. Keep candidate tools and reviewer notes there. Get team approval before adding tools.
-2. Create a separate Excel file with only the approved **Sheet1** and save it as `source-workbook.xlsx`. Open that copy before uploading and confirm it contains one tab and only public content. The website offers this whole file for download.
-3. In the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo), choose **Add file → Upload files** and upload `source-workbook.xlsx` at the top level. Choose **Create a new branch for this commit and start a pull request**. Include a short summary of the approved changes so the publisher can review it.
-4. Merge the pull request to publish. When the [GitHub Pages deployment](https://github.com/syd-kiwi/risk-bias-demo/actions) succeeds, [open the website](https://syd-kiwi.github.io/risk-bias-demo/) and check a tool you changed.
+1. Edit the team’s private Excel workbook in the shared folder. Keep candidate tools and reviewer notes there. Get team approval before adding tools.
+2. Save a public copy named `Repository of Quality Assessment and Risk of Bias Tools OSF(1).xlsx`. Keep the approved **Sheet1** and its formatting. Review every tab before uploading because visitors can download the whole file. The directory reads only **Sheet1**.
+3. On the repository’s **main** branch, choose **Add file → Upload files**. Upload the approved copy to the top level with the exact filename and choose **Commit directly to the main branch**.
+4. Once the GitHub Pages deployment succeeds under **Actions**, open the website. Check an updated tool and use **Download tool data** to verify the workbook.
 
 ### Spreadsheet rules
 
@@ -17,7 +17,7 @@ A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hen
 - Keep each tool’s rows together. Additional study types go below the tool with the name cell blank. Remove the full group of rows when deleting a tool.
 - Use the full address, including `https://`, in **Link to tool**.
 
-If you need to undo a published change, upload the previous approved workbook and merge it through the same process.
+If you need to undo a published change, upload the previous approved workbook to **main** using the same filename.
 
 For website maintenance and layout changes, see the [Developer README](DEVELOPER_README.md).
 

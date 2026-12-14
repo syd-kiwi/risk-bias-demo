@@ -11,7 +11,7 @@ Use this guide to find the right file, make a change, and check the result. For 
 | Change colors, spacing, fonts, or table layout | [styles.css](styles.css) | Edit the matching style rule. This also styles the author page. |
 | Update author names, biographies, or photos | [authors.html](authors.html) | Edit the matching author section. Photos are embedded image data URLs. |
 | Change search, filters, sorting, or tool details | [app.js](app.js) | Use the function guide below. Also edit the control or table markup in `index.html` when needed. |
-| Publish an approved Excel workbook | [source-workbook.xlsx](source-workbook.xlsx) | Replace the file with the approved single-tab workbook using the same filename. |
+| Publish an approved Excel workbook | [Published workbook](Repository%20of%20Quality%20Assessment%20and%20Risk%20of%20Bias%20Tools%20OSF%281%29.xlsx) | Upload the approved Excel copy to `main` using the exact filename. |
 
 **Adding tools requires team approval.** Keep unapproved candidates outside the published directory.
 
@@ -66,7 +66,7 @@ Study type choices come from the spreadsheet automatically. Evidence choices are
 
 ### Preview a replacement workbook
 
-Replace `source-workbook.xlsx` in your local checkout with an approved workbook containing only **Sheet1**. Keep the headings below. Refresh the local site to check the updates and confirm that the workbook downloads. The published site reads this file directly.
+Replace `Repository of Quality Assessment and Risk of Bias Tools OSF(1).xlsx` in your local checkout with an approved workbook using the same filename. Keep **Sheet1** and the headings below. The download includes every tab in the uploaded file. Refresh the local site to check the updates and confirm that the workbook downloads. The published site reads this file directly.
 
 ## 4. Understand the small amount of code
 
@@ -110,7 +110,7 @@ Before committing, check the parts you changed:
 - Directory code: check search, combined filters, sorting, clear filters, expanded details, and no results.
 - Data loading: confirm the approved workbook loads and downloads. Block the workbook request and reload to verify the error message, then unblock it.
 
-For code changes, use a branch and pull request so the diff can be reviewed. This repo has no committed automated test suite.
+Review the diff and preview website changes before committing to `main`. This repo has no committed automated test suite.
 
 After merging, check the deployment in GitHub **Settings → Pages**, then open [the published website](https://syd-kiwi.github.io/risk-bias-demo/) and verify the change. Workbook and code changes appear after the Pages deployment.
 
