@@ -7,7 +7,7 @@ A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hen
 ## Review and publish tool updates
 
 1. Edit the team’s private Excel workbook in the shared folder. Keep candidate tools and reviewer notes there. Get team approval before adding tools.
-2. Save a public copy named `Repository of Quality Assessment and Risk of Bias Tools OSF(1).xlsx`. Keep the approved **Sheet1** and its formatting. Review every tab before uploading because visitors can download the whole file. The directory reads only **Sheet1**.
+2. Save a public copy named `Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx`. Keep the approved **Sheet1** and its formatting. Review every tab before uploading because visitors can download the whole file. The directory reads only **Sheet1**.
 3. On the repository’s **main** branch, choose **Add file → Upload files**. Upload the approved copy to the top level with the exact filename and choose **Commit directly to the main branch**.
 4. Once the GitHub Pages deployment succeeds under **Actions**, open the website. Check an updated tool and use **Download tool data** to verify the workbook.
 
