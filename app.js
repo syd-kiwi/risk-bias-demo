@@ -19,7 +19,9 @@ async function startDirectory() {
     ['query','study','evidence','sort'].forEach(id=>$(id).addEventListener(id==='query'?'input':'change',render));
     $('reset').addEventListener('click',()=>{
       ['query','study','evidence'].forEach(id=>$(id).value='');
-      $('sort').value='source';render();
+      const sort = $('sort');
+      sort.value = Array.from(sort.options).find(option => option.defaultSelected)?.value ?? sort.options[0].value;
+      render();
     });
     controls.forEach(id=>$(id).disabled=false);
     render();
