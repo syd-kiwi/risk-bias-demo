@@ -6,13 +6,12 @@ Use this guide to find the right file, make a change, and check the result. For 
 
 | I want to… | Edit here | What to do |
 | --- | --- | --- |
-| Update a tool, description, citation, or link | [Google Sheet](https://docs.google.com/spreadsheets/d/1KPMWEY3MhG0sAQhqclQwoKqnzxfL0F9OlAPWLbLqVQM/edit) | Edit the approved content in **Sheet1**, then refresh the website after a few minutes. |
+| Update a tool, description, citation, or link | Team’s private Excel workbook | Follow the [review and publishing steps](README.md#review-and-publish-tool-updates). |
 | Change the homepage wording or section order | [index.html](index.html) | Find the visible text or section and edit it. |
 | Change colors, spacing, fonts, or table layout | [styles.css](styles.css) | Edit the matching style rule. This also styles the author page. |
 | Update author names, biographies, or photos | [authors.html](authors.html) | Edit the matching author section. Photos are embedded image data URLs. |
 | Change search, filters, sorting, or tool details | [app.js](app.js) | Use the function guide below. Also edit the control or table markup in `index.html` when needed. |
-| Connect a replacement Google Sheet | [data-source.json](data-source.json) | Replace `publishedCsvUrl` with the approved tab's published CSV URL. |
-| Refresh the saved Excel backup | [source-workbook.xlsx](source-workbook.xlsx) | Replace the file with an approved export using the same filename. |
+| Publish an approved Excel workbook | [source-workbook.xlsx](source-workbook.xlsx) | Replace the file with the approved single-tab workbook using the same filename. |
 
 **Adding tools requires Leila's approval.** Keep unapproved candidates outside the published directory.
 
@@ -47,14 +46,14 @@ Keep element IDs when moving sections: JavaScript uses them. Navigation, logos, 
 
 Example: add a **Maintainer** field to each tool.
 
-1. Add a `Maintainer` column to the Google Sheet and Excel backup.
+1. Add a `Maintainer` column to the private Excel workbook and publishing copy.
 2. In `workbook.js`, add `maintainer: 'Maintainer'` to the `headers` object.
 3. In the record object inside `parseWorkbook()`, add `maintainer: text(cell(row, 'maintainer'))`.
 4. In `app.js`, add `['Maintainer', r.maintainer]` to the list of detail fields in `render()`.
 5. To make it searchable, add `r.maintainer` to the search field list in `filterRecords()`.
-6. Check both the Google Sheet and backup loading.
+6. Preview the published workbook locally and confirm the new field loads.
 
-Follow the existing comma placement in each object or list. Adding a heading to `headers` makes it required in both data sources. If you want a separate table column, also add its heading in `index.html` and its cell in `render()`.
+Follow the existing comma placement in each object or list. Adding a heading to `headers` makes it required in the published workbook. If you want a separate table column, also add its heading in `index.html` and its cell in `render()`.
 
 ### Add or change a filter
 
@@ -65,19 +64,15 @@ Follow the existing comma placement in each object or list. Adding a heading to 
 
 Study type choices come from the spreadsheet automatically. Evidence choices are written directly in `index.html`.
 
-### Replace the data source or backup
+### Preview a replacement workbook
 
-In `data-source.json`, keep `mode` set to `"google-sheets"` for live data. Set `publishedCsvUrl` to a **published CSV** URL using HTTPS on `docs.google.com`. A normal editing or sharing URL will not work.
-
-To refresh the backup, export the approved sheet as Excel and replace `source-workbook.xlsx`. Keep the tab named **Sheet1** and the headings below. Every sheet included in the downloadable workbook is public.
-
-The backup is updated manually. To preview it locally, temporarily set `mode` to `"workbook"`, refresh, and restore `"google-sheets"` afterward.
+Replace `source-workbook.xlsx` in your local checkout with an approved workbook containing only **Sheet1**. Keep the headings below. Refresh the local site to check the updates and confirm that the workbook downloads. The published site reads this file directly.
 
 ## 4. Understand the small amount of code
 
 | File / function | Purpose |
 | --- | --- |
-| `workbook.js → loadWorkbook()` | Reads configuration, tries Google Sheets, then uses the Excel backup if the live request or parsing fails. |
+| `workbook.js → loadWorkbook()` | Fetches and parses the published Excel workbook. |
 | `workbook.js → parseWorkbook()` | Turns spreadsheet rows into tool records. |
 | `app.js → startDirectory()` | Loads records, fills study type choices, and connects controls. |
 | `app.js → filterRecords()` | Applies text search, study type, and evidence filters. |
@@ -99,7 +94,7 @@ The main page loads scripts in this order: **SheetJS → workbook.js → app.js*
 
 All seven headings are required. Column order can change.
 
-A row with a tool name starts a record. A following row with a blank name adds only its study type to that tool. Keep those rows together. Use full visible URLs in Google Sheets, including `https://`.
+A row with a tool name starts a record. A following row with a blank name adds only its study type to that tool. Keep those rows together. Use full visible URLs for tool links, including `https://`.
 
 ### When reorganizing files
 
@@ -113,10 +108,10 @@ Before committing, check the parts you changed:
 
 - Text or design: check desktop and narrow layouts, links, and keyboard access.
 - Directory code: check search, combined filters, sorting, clear filters, expanded details, and no results.
-- Data loading: block the Google CSV request in browser developer tools and reload. Confirm the backup notice appears, then unblock it. Missing configuration or an invalid source URL causes an error before fallback.
+- Data loading: confirm the approved workbook loads and downloads. Block the workbook request and reload to verify the error message, then unblock it.
 
 For code changes, use a branch and pull request so the diff can be reviewed. This repo has no committed automated test suite.
 
-After merging, check the deployment in GitHub **Settings → Pages**, then open [the published website](https://syd-kiwi.github.io/risk-bias-demo/) and verify the change. Google Sheet edits appear after republishing and a page refresh; code and file edits require a site deployment.
+After merging, check the deployment in GitHub **Settings → Pages**, then open [the published website](https://syd-kiwi.github.io/risk-bias-demo/) and verify the change. Workbook and code changes appear after the Pages deployment.
 
-If needed, revert the code commit. For Google Sheet edits, use **File → Version history**. Keep the author credits, Duke attribution, collection license, and dependency license.
+To roll back, revert the change in GitHub or publish the previous approved workbook. Keep the author credits, Duke attribution, collection license, and dependency license.

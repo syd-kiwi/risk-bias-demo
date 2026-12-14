@@ -4,36 +4,22 @@
 
 A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hendren.
 
-## How to update the tools
+## Review and publish tool updates
 
-**Edit the Google Sheet. You do not need to upload anything to GitHub.**
+1. Edit the team's private Excel workbook in your shared folder. Keep candidate tools and reviewer notes there. Get Leila's approval before adding tools.
+2. Create a separate Excel file with only the approved **Sheet1** and save it as `source-workbook.xlsx`. Open that copy before uploading and confirm it contains one tab and only public content. The website offers this whole file for download.
+3. In the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo), choose **Add file → Upload files** and upload `source-workbook.xlsx` at the top level. Choose **Create a new branch for this commit and start a pull request**. Include a short summary of the approved changes so the publisher can review it.
+4. Merge the pull request to publish. When the [GitHub Pages deployment](https://github.com/syd-kiwi/risk-bias-demo/actions) succeeds, [open the website](https://syd-kiwi.github.io/risk-bias-demo/) and check a tool you changed.
 
-1. Open [the Google Sheet](https://docs.google.com/spreadsheets/d/1KPMWEY3MhG0sAQhqclQwoKqnzxfL0F9OlAPWLbLqVQM/edit?usp=drivesdk) using your Virginia Tech account.
-2. Make your changes in **Sheet1**. Google saves them automatically.
-3. Wait a few minutes, then refresh the website and check a tool you changed.
+### Spreadsheet rules
 
-Only approved content belongs in Sheet1: this tab is published publicly. Sheet2 is not published. Other people need editing access to change the Google Sheet; ask the owner to grant it.
-
-## Keep these things the same
-
-- Keep the tab named **Sheet1** and keep all column headings.
+- Keep the tab named **Sheet1** and keep all seven column headings.
 - Keep each tool’s rows together. Additional study types go below the tool with the name cell blank. Remove the full group of rows when deleting a tool.
-- Get Leila’s approval before adding tools.
-- In **Link to tool**, enter the full web address as text, including `https://`. The live feed reads the displayed cell value.
+- Use the full address, including `https://`, in **Link to tool**.
 
-## If changes do not appear
+If you need to undo a published change, upload the previous approved workbook and merge it through the same process.
 
-Wait a few minutes and refresh again. In Google Sheets, check **File → Share → Publish to web → Published content & settings**. Keep **Sheet1** published and **Automatically republish when changes are made** checked.
-
-If Google is temporarily unavailable, the website shows a clearly labeled Excel backup. Recent edits may not appear until the live connection works again.
-
-To undo an edit in Google Sheets, use **File → Version history → See version history**. Ask the maintainer for help with author bios, photos, or design changes.
-
-## For the website maintainer
-
-See the [Developer README](DEVELOPER_README.md) for the code structure, local setup, and instructions for structural changes.
-
-`data-source.json` stores the published Google Sheets CSV link. `source-workbook.xlsx` is the saved backup, not the live source. If the Google Sheet is replaced or publishing is restarted with a new link, update the configuration. The site reads the live feed when visitors open or refresh the page; it does not continuously refresh an already-open page.
+For website maintenance and layout changes, see the [Developer README](DEVELOPER_README.md).
 
 ## Credits and license
 
