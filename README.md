@@ -6,7 +6,7 @@ A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hen
 
 ## Review and publish tool updates
 
-1. Edit the team's private Excel workbook in your shared folder. Keep candidate tools and reviewer notes there. Get Leila's approval before adding tools.
+1. Edit the team's private Excel workbook in your shared folder. Keep candidate tools and reviewer notes there. Get team approval before adding tools.
 2. Create a separate Excel file with only the approved **Sheet1** and save it as `source-workbook.xlsx`. Open that copy before uploading and confirm it contains one tab and only public content. The website offers this whole file for download.
 3. In the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo), choose **Add file → Upload files** and upload `source-workbook.xlsx` at the top level. Choose **Create a new branch for this commit and start a pull request**. Include a short summary of the approved changes so the publisher can review it.
 4. Merge the pull request to publish. When the [GitHub Pages deployment](https://github.com/syd-kiwi/risk-bias-demo/actions) succeeds, [open the website](https://syd-kiwi.github.io/risk-bias-demo/) and check a tool you changed.
