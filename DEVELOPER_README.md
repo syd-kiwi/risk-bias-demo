@@ -13,7 +13,7 @@ Use this guide to find the right file, make a change, and check the result. For 
 | Change search, filters, sorting, or tool details | [app.js](app.js) | Use the function guide below. Also edit the control or table markup in `index.html` when needed. |
 | Publish an approved Excel workbook | [source-workbook.xlsx](source-workbook.xlsx) | Replace the file with the approved single-tab workbook using the same filename. |
 
-**Adding tools requires Leila's approval.** Keep unapproved candidates outside the published directory.
+**Adding tools requires team approval.** Keep unapproved candidates outside the published directory.
 
 ## 2. Preview your changes
 
