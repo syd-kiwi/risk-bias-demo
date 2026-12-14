@@ -14,6 +14,7 @@ A searchable collection of assessment tools by Leila Ledbetter and Stephanie Hen
 ### Spreadsheet rules
 
 - Keep the tab named **Sheet1** and keep all seven column headings.
+- The website opens in **Spreadsheet order**, which follows the row order in **Sheet1**.
 - Keep each tool’s rows together. Additional study types go below the tool with the name cell blank. Remove the full group of rows when deleting a tool.
 - Use the full address, including `https://`, in **Link to tool**.
 
