@@ -25,49 +25,11 @@ You will edit this file on your computer and upload it to GitHub to replace the 
 
 ### Step 2: Add, edit, or remove tools
 
-#### Add a tool
+- **Add:** Check for duplicates, insert a new row after an existing tool and its study types, and fill in the existing columns. Check the citation and link.
+- **Edit:** Find the tool and update its information.
+- **Remove:** Delete the tool's entire row and any additional study type rows directly below it, up to the next named tool.
 
-1. Check that the tool is not already listed.
-2. Add a new row after the last study type of an existing tool, or at the end of the sheet.
-3. Fill in the following columns:
-
-| Column | What to enter |
-| --- | --- |
-| Tool Name | Full name of the tool |
-| Tool Description | What the tool assesses |
-| Citation | Original publication or reference |
-| Link to tool | Full website link, starting with `https://` |
-| Study Type/Intended Use | Type of study or intended use |
-| Validation/Reliability information published | Yes or No, based on the source. Leave blank if not recorded. |
-| Notes | Additional information that can be shared publicly |
-
-If a tool applies to more than one study type, add a separate row directly below it for each additional study type. Fill in only the **Study Type/Intended Use** column in those rows.
-
-Example:
-
-| Tool Name | Study Type/Intended Use |
-| --- | --- |
-| Example Tool A | Cohort studies |
-| | Case-control studies |
-| Example Tool B | Randomized controlled trials |
-
-This example contains two tools. Tool A has two study types.
-
-Check the citation and open the link to make sure it works.
-
-#### Edit a tool
-
-1. Use **Find** in Excel to search for the tool name.
-2. Update the information in the relevant cells.
-3. Add or remove study type rows if needed.
-
-#### Remove a tool
-
-1. Find the tool in Excel.
-2. Select the entire row and any additional study type rows directly beneath it, stopping before the next named tool.
-3. Right-click the selected row numbers and select **Delete**.
-
-Do not just erase the tool name. This may cause the website to attach the remaining study types to the previous tool.
+If a tool has multiple study types, add one row per additional study type directly below it. Fill in only the **Study Type/Intended Use** column in those rows.
 
 ### Step 3: Review and save
 
