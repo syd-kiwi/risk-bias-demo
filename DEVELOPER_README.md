@@ -6,7 +6,7 @@ Use this guide to find the right file, make a change, and check the result. For 
 
 | I want to… | Edit here | What to do |
 | --- | --- | --- |
-| Update a tool, description, citation, or link | Team’s private Excel workbook | Follow the [review and publishing steps](README.md#review-and-publish-tool-updates). |
+| Update a tool, description, citation, or link | Team’s private Excel workbook | Follow the [review and publishing steps](README.md#part-1-update-the-tool-collection). |
 | Change the homepage wording or section order | [index.html](index.html) | Find the visible text or section and edit it. |
 | Change colors, spacing, fonts, or table layout | [styles.css](styles.css) | Edit the matching style rule. This also styles the author page. |
 | Update author names, biographies, or photos | [authors.html](authors.html) | Edit the matching author section. Photos are embedded image data URLs. |
@@ -114,4 +114,4 @@ Review the diff and preview website changes before committing to `main`. This re
 
 After merging, check the deployment in GitHub **Settings → Pages**, then open [the published website](https://syd-kiwi.github.io/risk-bias-demo/) and verify the change. Workbook and code changes appear after the Pages deployment.
 
-To roll back, revert the change in GitHub or publish the previous approved workbook. Keep the author credits, Duke attribution, collection license, and dependency license.
+To roll back, revert the change in GitHub or publish the previous approved workbook. Keep the author credits, original Duke attribution and shared Virginia Tech and Duke identity, collection license, and dependency license.

@@ -143,13 +143,13 @@ The Excel file controls the tool data. The following files control how the websi
 
 **Change a heading:** Open `index.html`. Search for `Browse assessment tools` and replace it with the new heading.
 
-**Change the default tool order:** Open `index.html` and search for `id="sort"`. Move the word `selected` to the option you want:
+**Change the default tool order:** The website currently opens with **Tool name A–Z** selected. Open `index.html` and search for `id="sort"`. Move the word `selected` to the option you want:
 
 - Spreadsheet order: displays tools in the order they appear in Sheet1.
 - Tool name A–Z: displays tools alphabetically.
 - Tool name Z–A: displays tools in reverse alphabetical order.
 
-For example, to make A–Z the default:
+The current A–Z default is:
 
 ```html
 <select id="sort">
