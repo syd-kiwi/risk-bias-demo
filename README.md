@@ -45,7 +45,7 @@ Before uploading, check that:
 - All seven column headings are unchanged and in the first row.
 - The existing Excel formatting is preserved.
 - Each tool and its study type rows stay together. Do not sort individual rows separately.
-- Private notes, candidate tools, and unapproved information have been removed from every tab, including hidden tabs. Visitors can download the entire workbook.
+- Private notes, candidate tools, and unapproved information have been removed from every tab, including hidden tabs. The website no longer has a workbook download button, but the underlying workbook remains publicly accessible because the directory loads it directly.
 
 Close the Excel file after saving it.
 
@@ -71,7 +71,7 @@ If you cannot upload or save the file, contact the repository administrator.
 3. Open the [website](https://syd-kiwi.github.io/risk-bias-demo/) and refresh it.
 4. Search for the updated tool. If you removed a tool, make sure it is gone.
 5. Check its citation, link, and study types.
-6. Select **Download tool data** and check that the downloaded file contains your changes.
+6. Open the updated workbook in the GitHub repository to confirm that it contains your approved changes.
 
 **If the changes do not appear:** Check that the upload succeeded, confirm the filename, and refresh the website again.
 

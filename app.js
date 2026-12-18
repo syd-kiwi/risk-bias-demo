@@ -27,7 +27,7 @@ async function startDirectory() {
     render();
   } catch(error) {
     $('count').setAttribute('role','alert');
-    $('count').textContent='The tool directory could not load. Please refresh the page or download the source spreadsheet above.';
+    $('count').textContent='The tool directory could not load. Please refresh the page and try again.';
     $('load-error').hidden=false;
     $('load-error').textContent=error.message;
     console.error('Workbook load failed:',error);

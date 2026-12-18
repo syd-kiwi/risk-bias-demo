@@ -66,7 +66,7 @@ Study type choices come from the spreadsheet automatically. Evidence choices are
 
 ### Preview a replacement workbook
 
-Replace `Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx` in your local checkout with an approved workbook using the same filename. Keep **Sheet1** and the headings below. The download includes every tab in the uploaded file. Refresh the local site to check the updates and confirm that the workbook downloads. The published site reads this file directly.
+Replace `Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx` in your local checkout with an approved workbook using the same filename. Keep **Sheet1** and the headings below. The entire uploaded workbook remains publicly accessible even though the website does not offer a download button. Refresh the local site and confirm that the updated tools load. The published site reads this file directly.
 
 ## 4. Understand the small amount of code
 
@@ -108,7 +108,7 @@ Before committing, check the parts you changed:
 
 - Text or design: check desktop and narrow layouts, links, and keyboard access.
 - Directory code: check search, combined filters, sorting, clear filters, expanded details, and no results.
-- Data loading: confirm the approved workbook loads and downloads. Block the workbook request and reload to verify the error message, then unblock it.
+- Data loading: confirm the approved workbook loads. Block the workbook request and reload to verify the error message, then unblock it.
 
 Review the diff and preview website changes before committing to `main`. This repo has no committed automated test suite.
 
