@@ -16,7 +16,7 @@ The website gets its tool information from an Excel file. To update the website,
 ### Step 1: Download the Excel file from GitHub
 
 1. Open the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo).
-2. Select the [Excel file](Repository%20of%20Quality%20Assessment%20and%20Risk%20of%20Bias%20Tools%20OSF.xlsx).
+2. Select the [Excel file](Repository_of_Quality_Assessment_and_Risk_of_Bias_Tools.xlsx).
 3. Select **Download raw file** to save it to your computer.
 4. Keep a backup of the original file.
 5. Open the downloaded file in Excel and select the **Sheet1** tab.
@@ -37,7 +37,7 @@ Get team approval, including Leila's approval for new tools, before publishing.
 
 Save the approved Excel Workbook (.xlsx) with this exact filename:
 
-`Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx`
+`Repository_of_Quality_Assessment_and_Risk_of_Bias_Tools.xlsx`
 
 Before uploading, check that:
 

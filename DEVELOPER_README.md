@@ -11,7 +11,7 @@ Use this guide to find the right file, make a change, and check the result. For 
 | Change colors, spacing, fonts, or table layout | [styles.css](styles.css) | Edit the matching style rule. This also styles the author page. |
 | Update author names, biographies, or photos | [authors.html](authors.html) | Edit the matching author section. Photos are embedded image data URLs. |
 | Change search, filters, sorting, or tool details | [app.js](app.js) | Use the function guide below. Also edit the control or table markup in `index.html` when needed. |
-| Publish an approved Excel workbook | [Published workbook](Repository%20of%20Quality%20Assessment%20and%20Risk%20of%20Bias%20Tools%20OSF.xlsx) | Upload the approved Excel copy to `main` using the exact filename. |
+| Publish an approved Excel workbook | [Published workbook](Repository_of_Quality_Assessment_and_Risk_of_Bias_Tools.xlsx) | Upload the approved Excel copy to `main` using the exact filename. |
 
 **Adding tools requires team approval.** Keep unapproved candidates outside the published directory.
 
@@ -66,7 +66,7 @@ Study type choices come from the spreadsheet automatically. Evidence choices are
 
 ### Preview a replacement workbook
 
-Replace `Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx` in your local checkout with an approved workbook using the same filename. Keep **Sheet1** and the headings below. The entire uploaded workbook remains publicly accessible even though the website does not offer a download button. Refresh the local site and confirm that the updated tools load. The published site reads this file directly.
+Replace `Repository_of_Quality_Assessment_and_Risk_of_Bias_Tools.xlsx` in your local checkout with an approved workbook using the same filename. Keep **Sheet1** and the headings below. The entire uploaded workbook remains publicly accessible even though the website does not offer a download button. Refresh the local site and confirm that the updated tools load. The published site reads this file directly.
 
 ## 4. Understand the small amount of code
 

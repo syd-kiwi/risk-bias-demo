@@ -51,7 +51,7 @@
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 15000);
     try {
-      const response = await fetch('Repository%20of%20Quality%20Assessment%20and%20Risk%20of%20Bias%20Tools%20OSF.xlsx', {
+      const response = await fetch('Repository_of_Quality_Assessment_and_Risk_of_Bias_Tools.xlsx', {
         cache: 'no-store', credentials: 'omit', signal: controller.signal
       });
       if (!response.ok) throw new Error('Spreadsheet download failed (' + response.status + ').');
