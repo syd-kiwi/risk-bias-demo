@@ -13,13 +13,15 @@ This guide explains how librarians can maintain the website.
 
 The website gets its tool information from an Excel file. To update the website, simply edit the workbook, get approval, and upload the approved version to GitHub.
 
-### Step 1: Open Excel
+### Step 1: Download the Excel file from GitHub
 
-1. Open the team's private workbook in the shared folder.
-2. Keep a backup of the last approved version.
-3. Open the **Sheet1** tab.
+1. Open the [GitHub repository](https://github.com/syd-kiwi/risk-bias-demo).
+2. Select the [Excel file](Repository%20of%20Quality%20Assessment%20and%20Risk%20of%20Bias%20Tools%20OSF.xlsx).
+3. Select **Download raw file** to save it to your computer.
+4. Keep a backup of the original file.
+5. Open the downloaded file in Excel and select the **Sheet1** tab.
 
-You can also download the current public workbook [here](Repository%20of%20Quality%20Assessment%20and%20Risk%20of%20Bias%20Tools%20OSF.xlsx) or by selecting **Download tool data** on the website.
+You will edit this file on your computer and upload it to GitHub to replace the existing file.
 
 ### Step 2: Add, edit, or remove tools
 
@@ -71,7 +73,7 @@ Do not just erase the tool name. This may cause the website to attach the remain
 
 Get team approval, including Leila's approval for new tools, before publishing.
 
-Save a separate public copy as an Excel Workbook (.xlsx) with this exact filename:
+Save the approved Excel Workbook (.xlsx) with this exact filename:
 
 `Repository of Quality Assessment and Risk of Bias Tools OSF.xlsx`
 
